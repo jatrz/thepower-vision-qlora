@@ -1,0 +1,87 @@
+{
+  "etapa": "baseline",
+  "modelo": "LiquidAI/LFM2.5-VL-450M",
+  "revision_modelo": "fc6221ca597f3315e4f82fc2df606783267b34ba",
+  "parametros_generacion": {
+    "max_new_tokens": 200,
+    "do_sample": false,
+    "repetition_penalty": 1.05
+  },
+  "resultados": [
+    {
+      "indice": 5,
+      "producto": "Shapes Structured Vinyl Soft Seating with Durable Frame- Round Cylinder Stool 18\"H- Blue",
+      "categoria": "Home & Kitchen | Furniture | Kids' Furniture | Chairs & Seats | Stools",
+      "instruccion": "Write a product description for our online store.\nProduct: Shapes Structured Vinyl Soft Seating with Durable Frame- Round Cylinder Stool 18\"H- Blue\nCategory: Home & Kitchen",
+      "sha256_imagen": "6f22efa4a8817defcb2d0695eb657dba6524e50a4aae4eb4bad3f7acd4f401b3",
+      "referencia": "Adorable & Durable Round Blue Stool for Kids!  This 18\" high vinyl-covered cylinder stool features a sturdy frame, perfect for little ones.  Easy to clean and built to last. Ideal for playrooms, bedrooms, and more.  Shop now!",
+      "palabras_referencia": 37,
+      "descripcion": "The Shapes Structured Vinyl Soft Seating with Durable Frame-Round Cylinder Stool 18\"H- Blue is a stylish and functional piece of furniture that combines the elegance of a round cylinder stool with the practicality of a soft seating option. This 18-inch high, blue vinyl stool features a durable frame design that ensures stability and longevity. The sturdy construction makes it an ideal choice for both home and office settings, providing a comfortable and supportive seating solution.\n\nKey Features:\n- **Durable Frame**: Made from high-quality vinyl, this stool is built to withstand daily use without compromising on style or comfort.\n- **Round Cylinder Stool**: The unique design of the stool offers a modern aesthetic while maintaining functionality.\n- **18\"H- Size**: This size is perfect for various room dimensions, making it versatile for different spaces.\n- **Blue Color**: The striking blue color adds a pop of color to any room,",
+      "palabras": 147,
+      "tokens_entrada": 309,
+      "tokens_generados": 200,
+      "latencia_segundos": 45.7926,
+      "limite_tokens_alcanzado": true
+    },
+    {
+      "indice": 36,
+      "producto": "Jabber Ball Cat Junior, Yellow",
+      "categoria": "Toys & Games | Baby & Toddler Toys",
+      "instruccion": "Write a product description for our online store.\nProduct: Jabber Ball Cat Junior, Yellow\nCategory: Toys & Games",
+      "sha256_imagen": "f051cd1047d8a7728f5789f8769b3a704f0db9ed8a1ee2393c8e2add0a664ded",
+      "referencia": "Engage your little one with the Jabber Ball Cat Junior in sunny yellow! This playful baby toy is perfect for developing sensory skills and hand-eye coordination.  Soft, safe, and stimulating, it's the ideal gift for toddlers.",
+      "palabras_referencia": 36,
+      "descripcion": "Jabber Ball Cat Junior is a vibrant yellow toy that brings the fun of a cat to life. This playful companion features a charming design with expressive eyes and a delightful smile, making it an ideal addition to any child's collection. The toy is perfect for young children who enjoy interactive play and are eager to explore their imagination.\n\nThe Jabber Ball Cat Junior is designed to be both entertaining and educational. It comes with a sturdy base that ensures stability during playtime, and its soft, plush material provides a comfortable grip for kids to hold and interact with. The toy is also easy to clean, making it a practical choice for parents looking for durable and safe toys for their children.\n\nWhether you're looking for a fun and engaging toy or a thoughtful gift for a child, the Jabber Ball Cat Junior is sure to bring joy and excitement to your home. Its bright colors and friendly appearance make it a standout item in any child's toy collection.",
+      "palabras": 169,
+      "tokens_entrada": 276,
+      "tokens_generados": 197,
+      "latencia_segundos": 24.0234,
+      "limite_tokens_alcanzado": false
+    },
+    {
+      "indice": 38,
+      "producto": "Prism Kite Technology Neutrino in Orange and Yellow",
+      "categoria": "Toys & Games | Sports & Outdoor Play | Kites & Wind Spinners | Kites",
+      "instruccion": "Write a product description for our online store.\nProduct: Prism Kite Technology Neutrino in Orange and Yellow\nCategory: Toys & Games",
+      "sha256_imagen": "21b0d72a712c5d7554792af9d74f55ffaad7b843a71bcbbacc80336dd2232828",
+      "referencia": "Soar to new heights with the Prism Kite Technology Neutrino! This vibrant orange and yellow kite is perfect for kids and adults, offering easy launch and impressive flight performance.  Lightweight yet durable, it's ideal for breezy days. Grab yours and experience the thrill!",
+      "palabras_referencia": 43,
+      "descripcion": "The Prism Kite Technology Neutrino in Orange and Yellow is a vibrant and eye-catching toy that combines the fun of kites with the precision of a Neutron interferometer. This unique toy features a sleek, orange body with yellow accents, making it an ideal addition to any child's playroom or hobby corner.\n\nThe Neutron interferometer design allows the toy to create mesmerizing patterns and shapes as it moves through the air, providing endless entertainment and visual stimulation. The intricate details and high-quality materials ensure durability and longevity, making it a reliable and attractive choice for both children and adults.\n\nWhether you're looking for a creative and engaging toy or simply seeking a new addition to your collection, the Prism Kite Technology Neutrino in Orange and Yellow is sure to delight and inspire. Its combination of color, design, and functionality make it a standout item in any toy enthusiast's arsenal.",
+      "palabras": 148,
+      "tokens_entrada": 218,
+      "tokens_generados": 195,
+      "latencia_segundos": 19.3484,
+      "limite_tokens_alcanzado": false
+    },
+    {
+      "indice": 100,
+      "producto": "Hot Wheels Monster Trucks 1:24 Scale Assortment, Twin Mill",
+      "categoria": null,
+      "instruccion": "Write a product description for our online store.\nProduct: Hot Wheels Monster Trucks 1:24 Scale Assortment, Twin Mill\nCategory: ",
+      "sha256_imagen": "83d7c5f093e4e814b1ecb3ae315f20237079dc510c235d9ed4a022caad3936d1",
+      "referencia": "Unleash the power of the iconic Hot Wheels Monster Trucks Twin Mill! This 1:24 scale die-cast vehicle features incredible detail and is perfect for thrilling stunts and imaginative play.  Collect them all!",
+      "palabras_referencia": 32,
+      "descripcion": "Hot Wheels Monster Trucks 1:24 Scale Assortment, Twin Mill is the perfect collection of high-quality, detailed monster truck models that are sure to captivate any enthusiast. This exclusive set features a diverse range of iconic and unique monster truck designs, from classic to futuristic, all meticulously crafted in 1:24 scale.\n\nEach model is designed with exceptional attention to detail, ensuring every aspect of the truck is rendered with precision and accuracy. Whether you're a collector, a fan, or simply someone who loves the world of monster trucks, this set offers an immersive experience that will transport you to the thrilling world of these legendary vehicles.\n\nThe collection includes a wide array of models, from the iconic Darth Vader to the sleek, modern designs of the latest generation of monster trucks. Each piece is carefully selected to showcase the unique characteristics and design elements that make these trucks so beloved by fans worldwide.\n\nWhether you're looking to display",
+      "palabras": 157,
+      "tokens_entrada": 299,
+      "tokens_generados": 200,
+      "latencia_segundos": 12.9125,
+      "limite_tokens_alcanzado": true
+    },
+    {
+      "indice": 200,
+      "producto": "Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter",
+      "categoria": "Toys & Games | Party Supplies | Cake & Cupcake Toppers | Cake Toppers",
+      "instruccion": "Write a product description for our online store.\nProduct: Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter\nCategory: Toys & Games",
+      "sha256_imagen": "41f6c35c71dc504770beac902932edd5502d55c886c2c974af6874191799d14b",
+      "referencia": "Elegant \"Mr & Mrs\" gold glitter acrylic cake topper. Perfect for weddings & anniversaries.  Adds a touch of sparkle to your celebration!",
+      "palabras_referencia": 22,
+      "descripcion": "Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter\" is an acrylic cake topper designed to resemble the script of a mother and daughter. The topper features a gold glitter effect that gives it a sparkling, elegant appearance. It's perfect for adding a touch of sophistication to any wedding or bridal shower. The topper is made from high-quality acrylic material, ensuring durability and longevity. It comes in a small package, making it easy to carry and display. Whether you're planning a special occasion or simply want to add a unique decorative element to your home, this unik occasion is a great choice.",
+      "palabras": 105,
+      "tokens_entrada": 274,
+      "tokens_generados": 139,
+      "latencia_segundos": 6.2447,
+      "limite_tokens_alcanzado": false
+    }
+  ]
+}

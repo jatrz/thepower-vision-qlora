@@ -1,0 +1,24 @@
+{
+  "ejecucion": "20261211-114312",
+  "motivo": "Reinicio inesperado del entorno Colab",
+  "origen_adaptador": "Google Drive",
+  "revision_modelo": "fc6221ca597f3315e4f82fc2df606783267b34ba",
+  "revision_dataset": "f08a021c69c51d6894cfe39206448e7785d6156b",
+  "gpu": "Tesla T4",
+  "cuantizacion_4bit": true,
+  "capas_4bit": 167,
+  "parametros_logicos": 454715392,
+  "parametros_entrenables": 0,
+  "indices_prueba": [
+    5,
+    36,
+    38,
+    100,
+    200
+  ],
+  "productos_evaluados": 5,
+  "coincidencias_exactas": 5,
+  "reproducibilidad_porcentaje": 100.0,
+  "reentrenamiento_necesario": false,
+  "recuperacion_correcta": true
+}

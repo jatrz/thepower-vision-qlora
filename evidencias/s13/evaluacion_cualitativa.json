@@ -1,0 +1,88 @@
+{
+  "metodo": "Evaluacion manual asistida por IA",
+  "escala_por_criterio": [
+    0,
+    1,
+    2
+  ],
+  "n_productos": 5,
+  "puntuacion_maxima": 40,
+  "criterios": {
+    "fidelidad_visual": {
+      "antes": [
+        2,
+        1,
+        1,
+        1,
+        2
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        1,
+        2
+      ]
+    },
+    "identificacion_producto": {
+      "antes": [
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    "estilo_comercial": {
+      "antes": [
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "despues": [
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    },
+    "ausencia_invenciones": {
+      "antes": [
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "despues": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    }
+  },
+  "limitaciones": [
+    "Muestra reducida de cinco productos.",
+    "Evaluacion subjetiva asistida por IA.",
+    "Persisten errores semanticos y afirmaciones no verificadas.",
+    "Se requiere revision humana antes de un uso comercial."
+  ],
+  "puntuacion_antes": 20,
+  "puntuacion_despues": 30,
+  "mejora_relativa_porcentaje": 50.0,
+  "productos_mejorados": 4,
+  "productos_sin_cambios": 1,
+  "productos_empeorados": 0
+}

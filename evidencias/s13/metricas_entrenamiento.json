@@ -1,0 +1,23 @@
+{
+  "duracion_segundos": 141.22720667900012,
+  "duracion_minutos": 2.3537867779833355,
+  "vram_pico_asignada_mib": 1435.498046875,
+  "vram_pico_reservada_mib": 1538.0,
+  "pasos_optimizacion": 100,
+  "epocas": 1.0,
+  "metricas_train": {
+    "train_runtime": 140.5894,
+    "train_samples_per_second": 2.845,
+    "train_steps_per_second": 0.711,
+    "total_flos": 301440559472640.0,
+    "train_loss": 1.6272356057167052,
+    "epoch": 1.0
+  },
+  "metricas_validacion": {
+    "eval_loss": 1.5263879299163818,
+    "eval_entropy": 1.5262948346138,
+    "eval_mean_token_accuracy": 0.6508125042915345,
+    "eval_num_tokens": 129682.0
+  },
+  "adaptador_mib": 22.90088653564453
+}

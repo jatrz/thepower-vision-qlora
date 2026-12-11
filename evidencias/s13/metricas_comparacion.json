@@ -1,0 +1,109 @@
+{
+  "n_productos": 5,
+  "media_palabras_antes": 145.2,
+  "media_palabras_despues": 37.2,
+  "media_palabras_referencia": 34.0,
+  "reduccion_palabras_porcentaje": 74.3801652892562,
+  "error_medio_longitud_antes": 111.2,
+  "error_medio_longitud_despues": 10.4,
+  "productos_con_longitud_mas_proxima": 5,
+  "cta_antes": 0,
+  "cta_despues": 4,
+  "titular_aproximado_antes": 0,
+  "titular_aproximado_despues": 1,
+  "media_tokens_antes": 186.2,
+  "media_tokens_despues": 54.4,
+  "media_latencia_antes": 21.664319999999996,
+  "media_latencia_despues": 3.3040999999999996,
+  "limite_tokens_antes": 2,
+  "limite_tokens_despues": 0,
+  "evaluacion_cualitativa": "completada",
+  "metricas_cualitativas": {
+    "metodo": "Evaluacion manual asistida por IA",
+    "escala_por_criterio": [
+      0,
+      1,
+      2
+    ],
+    "n_productos": 5,
+    "puntuacion_maxima": 40,
+    "criterios": {
+      "fidelidad_visual": {
+        "antes": [
+          2,
+          1,
+          1,
+          1,
+          2
+        ],
+        "despues": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      },
+      "identificacion_producto": {
+        "antes": [
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "despues": [
+          2,
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "estilo_comercial": {
+        "antes": [
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "despues": [
+          2,
+          2,
+          2,
+          2,
+          1
+        ]
+      },
+      "ausencia_invenciones": {
+        "antes": [
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "despues": [
+          1,
+          1,
+          1,
+          1,
+          0
+        ]
+      }
+    },
+    "limitaciones": [
+      "Muestra reducida de cinco productos.",
+      "Evaluacion subjetiva asistida por IA.",
+      "Persisten errores semanticos y afirmaciones no verificadas.",
+      "Se requiere revision humana antes de un uso comercial."
+    ],
+    "puntuacion_antes": 20,
+    "puntuacion_despues": 30,
+    "mejora_relativa_porcentaje": 50.0,
+    "productos_mejorados": 4,
+    "productos_sin_cambios": 1,
+    "productos_empeorados": 0
+  }
+}

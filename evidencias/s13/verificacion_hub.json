@@ -1,0 +1,45 @@
+{
+  "repositorio": "javiz12188/lfm25-vl-descripciones-tienda",
+  "revision": "bd50b7e4b22c1ce5e31daa9ffe1fb2b16a9a53e5",
+  "revision_modelo_base": "fc6221ca597f3315e4f82fc2df606783267b34ba",
+  "modelo_cuantizado": true,
+  "recarga_correcta": true,
+  "integridad_adaptador_verificada": true,
+  "sha256_adaptador_local": "74a88a5039b054764b4338535c10e8ce870b648de8602fd279f7d1a15609e7f7",
+  "sha256_adaptador_remoto": "74a88a5039b054764b4338535c10e8ce870b648de8602fd279f7d1a15609e7f7",
+  "productos_verificados": 5,
+  "coincidencias_exactas": 5,
+  "reproducibilidad_textual_completa": true,
+  "detalle": [
+    {
+      "indice": 5,
+      "producto": "Shapes Structured Vinyl Soft Seating with Durable Frame- Round Cylinder Stool 18\"H- Blue",
+      "respuesta_no_vacia": true,
+      "coincidencia_exacta": true
+    },
+    {
+      "indice": 36,
+      "producto": "Jabber Ball Cat Junior, Yellow",
+      "respuesta_no_vacia": true,
+      "coincidencia_exacta": true
+    },
+    {
+      "indice": 38,
+      "producto": "Prism Kite Technology Neutrino in Orange and Yellow",
+      "respuesta_no_vacia": true,
+      "coincidencia_exacta": true
+    },
+    {
+      "indice": 100,
+      "producto": "Hot Wheels Monster Trucks 1:24 Scale Assortment, Twin Mill",
+      "respuesta_no_vacia": true,
+      "coincidencia_exacta": true
+    },
+    {
+      "indice": 200,
+      "producto": "Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter",
+      "respuesta_no_vacia": true,
+      "coincidencia_exacta": true
+    }
+  ]
+}

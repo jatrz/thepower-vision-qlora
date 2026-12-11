@@ -1,0 +1,28 @@
+{
+  "repositorio": "javiz12188/lfm25-vl-descripciones-tienda",
+  "url": "https://huggingface.co/javiz12188/lfm25-vl-descripciones-tienda",
+  "revision": "f62b8ff5db5577f7ef1f46b2098c7cacdcb2cfc0",
+  "privado": false,
+  "archivos": [
+    ".gitattributes",
+    "LICENSE",
+    "README.md",
+    "adapter_config.json",
+    "adapter_model.safetensors",
+    "chat_template.jinja",
+    "processor_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "adaptador_mib": 22.90088653564453,
+  "recarga_verificada": true,
+  "licencia_publicada": true,
+  "model_card_publicada": true,
+  "revision_verificada": "bd50b7e4b22c1ce5e31daa9ffe1fb2b16a9a53e5",
+  "coincidencias_exactas": 5,
+  "integridad_adaptador_verificada": true,
+  "acceso_publico_verificado": true,
+  "descarga_anonima_verificada": true,
+  "sha256_adaptador": "74a88a5039b054764b4338535c10e8ce870b648de8602fd279f7d1a15609e7f7",
+  "licencia_integra": true
+}

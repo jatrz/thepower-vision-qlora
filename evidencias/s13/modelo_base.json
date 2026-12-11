@@ -1,0 +1,12 @@
+{
+  "revision": "fc6221ca597f3315e4f82fc2df606783267b34ba",
+  "cargado_en_4bit": true,
+  "preparado_para_kbit": true,
+  "parametros_base_congelados": true,
+  "tipo_cuantizacion": "nf4",
+  "doble_cuantizacion": true,
+  "capas_lineales_4bit": 167,
+  "memoria_modelo_mib": 439.258056640625,
+  "vram_asignada_mib": 446.166015625,
+  "vram_pico_mib": 574.04296875
+}

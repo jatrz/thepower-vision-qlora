@@ -1,0 +1,47 @@
+[
+  {
+    "indice": 5,
+    "producto": "Shapes Structured Vinyl Soft Seating with Durable Frame- Round Cylinder Stool 18\"H- Blue",
+    "instruccion": "Write a product description for our online store.\nProduct: Shapes Structured Vinyl Soft Seating with Durable Frame- Round Cylinder Stool 18\"H- Blue\nCategory: Home & Kitchen",
+    "descripcion": "Craft your own unique stool with this 18\" blue rounded cylinder vinyl seat. Durable frame and soft cushion make it perfect for everyday use or play. Shop now!",
+    "descripcion_esperada": "Craft your own unique stool with this 18\" blue rounded cylinder vinyl seat. Durable frame and soft cushion make it perfect for everyday use or play. Shop now!",
+    "latencia_segundos": 2.6368602409997948,
+    "tokens_generados": 37
+  },
+  {
+    "indice": 36,
+    "producto": "Jabber Ball Cat Junior, Yellow",
+    "instruccion": "Write a product description for our online store.\nProduct: Jabber Ball Cat Junior, Yellow\nCategory: Toys & Games",
+    "descripcion": "Unleash your little one's inner cat with the Jabber Ball Cat Junior (Yellow)! This adorable yellow cat is perfect for toddlers and preschoolers.  A fun and engaging toy that encourages imaginative play.  Shop now for your child's new favorite feline companion!",
+    "descripcion_esperada": "Unleash your little one's inner cat with the Jabber Ball Cat Junior (Yellow)! This adorable yellow cat is perfect for toddlers and preschoolers.  A fun and engaging toy that encourages imaginative play.  Shop now for your child's new favorite feline companion!",
+    "latencia_segundos": 3.901501278000069,
+    "tokens_generados": 60
+  },
+  {
+    "indice": 38,
+    "producto": "Prism Kite Technology Neutrino in Orange and Yellow",
+    "instruccion": "Write a product description for our online store.\nProduct: Prism Kite Technology Neutrino in Orange and Yellow\nCategory: Toys & Games",
+    "descripcion": "Unleash your inner kite enthusiast with the Prism Kite Technology Neutrino! This vibrant orange and yellow kite is perfect for beginners.  Durable construction ensures long-lasting fun.  Shop now for hours of colorful aerial adventures!",
+    "descripcion_esperada": "Unleash your inner kite enthusiast with the Prism Kite Technology Neutrino! This vibrant orange and yellow kite is perfect for beginners.  Durable construction ensures long-lasting fun.  Shop now for hours of colorful aerial adventures!",
+    "latencia_segundos": 3.0381441280001127,
+    "tokens_generados": 53
+  },
+  {
+    "indice": 100,
+    "producto": "Hot Wheels Monster Trucks 1:24 Scale Assortment, Twin Mill",
+    "instruccion": "Write a product description for our online store.\nProduct: Hot Wheels Monster Trucks 1:24 Scale Assortment, Twin Mill\nCategory: ",
+    "descripcion": "Upgrade your Hot Wheels collection with this 1:24 scale Twin Mill monster truck assortment!  Perfect for collectors and enthusiasts, these detailed trucks offer stunning realism.  Shop now for your next awesome ride!",
+    "descripcion_esperada": "Upgrade your Hot Wheels collection with this 1:24 scale Twin Mill monster truck assortment!  Perfect for collectors and enthusiasts, these detailed trucks offer stunning realism.  Shop now for your next awesome ride!",
+    "latencia_segundos": 2.584910766000121,
+    "tokens_generados": 45
+  },
+  {
+    "indice": 200,
+    "producto": "Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter",
+    "instruccion": "Write a product description for our online store.\nProduct: Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter\nCategory: Toys & Games",
+    "descripcion": "Add a touch of glamour to your Mr & Mrs's birthday cake with this Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter.\"  This adorable gold glitter topper features the perfect script design, making it a must-have for any celebration.  Perfect for kids' birthdays and other special occasions.",
+    "descripcion_esperada": "Add a touch of glamour to your Mr & Mrs's birthday cake with this Unik Occasions \"Mr & Mrs Script Acrylic Cake Topper - Gold Glitter.\"  This adorable gold glitter topper features the perfect script design, making it a must-have for any celebration.  Perfect for kids' birthdays and other special occasions.",
+    "latencia_segundos": 4.967133472000114,
+    "tokens_generados": 77
+  }
+]

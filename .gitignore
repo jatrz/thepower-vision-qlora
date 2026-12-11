@@ -26,6 +26,7 @@ checkpoint-*/
 outputs/
 models/
 adapters/
+adaptador_final/
 *.safetensors
 *.bin
 *.pt
