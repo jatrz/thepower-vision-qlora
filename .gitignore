@@ -1,0 +1,46 @@
+# Credenciales
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+secrets.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Material original del profesor
+referencias/
+
+# Modelos y entrenamiento
+checkpoints/
+checkpoint-*/
+outputs/
+models/
+adapters/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Datos y caches
+data/
+.cache/
+wandb/
+runs/
+logs/
+
+# Editores y sistema operativo
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
